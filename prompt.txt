@@ -1,0 +1,24 @@
+Prompt used to build this entry
+================================
+
+Build a make.fun entry for the competition "Adulthood, Reviewed in
+One Sentence".
+
+The entry is a Python program (standard library only) that prints
+exactly ONE sentence to stdout: a product-style review of being an
+adult. The sentence must be funny, painfully honest, and true for
+almost everyone. It must be at most 25 words long, contain no link,
+no image, and no newline. The program must be deterministic (the
+same output on every run), fast (well under 10 seconds), and always
+exit 0.
+
+After printing, the program best-effort writes the same sentence to
+entry.txt inside the directory from the MAKEFUN_OUTPUT_DIR
+environment variable, or /output when that variable is unset. It
+must never write any file to the current working directory before
+printing, and any file-writing failure must be swallowed silently
+while the program still exits 0.
+
+Also write a README with the three make.fun badges for this bounty,
+the sentence itself, a short description of how the program works,
+and how to run it with python3.
